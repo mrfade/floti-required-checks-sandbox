@@ -1,0 +1,7 @@
+{
+  "name": "floti-required-checks-sandbox",
+  "private": true,
+  "scripts": {
+    "test": "node test.js"
+  }
+}
