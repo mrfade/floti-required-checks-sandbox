@@ -1,6 +1,9 @@
 name: ci
 on:
+  # Simulated dropped event: a push to an open PR (synchronize, e.g. an update-branch merge) starts no run, so the
+  # required check `ci` stays "expected" on the new head.
   pull_request:
+    types: [opened, reopened]
   push:
     branches: [main]
 jobs:
